@@ -1,0 +1,257 @@
+{
+  "case_id": "synthetic-suite-001",
+  "status": "complete",
+  "summary": {
+    "input_count": 5,
+    "decision_count": 5,
+    "keep_count": 2,
+    "pending_count": 1,
+    "exclude_count": 2,
+    "primary_count": 2,
+    "requested_k": 2,
+    "k_rule": "Among keep decisions, take canonical/unique/direct or indirect reports before variants; preserve order."
+  },
+  "ranking_policy": {
+    "scale": "0-100",
+    "weights": {
+      "question": 7,
+      "object": 5,
+      "method": 5,
+      "evidence": 4,
+      "scope": 4
+    },
+    "dimension_range": "0-4",
+    "ties": "Preserve explicit tie groups; apply stated deterministic tie-break only for display order."
+  },
+  "primary_records": [
+    "A",
+    "C"
+  ],
+  "pending_records": [
+    "D"
+  ],
+  "excluded_records": [
+    "A-preprint",
+    "B"
+  ],
+  "ties": [],
+  "ranked_records": [
+    {
+      "record_id": "A",
+      "input_id": "A",
+      "input_index": 1,
+      "title": "Intervention X for condition Z: a randomized trial",
+      "relation": "direct",
+      "decision": "keep",
+      "evidence_role": "core_evidence",
+      "exclusion_reason": "",
+      "scores": {
+        "question": 4,
+        "object": 4,
+        "method": 4,
+        "evidence": 4,
+        "scope": 4
+      },
+      "evidence": [
+        {
+          "source_path": "$.candidates[0]",
+          "field": "abstract",
+          "quote": "We enrolled adults with condition Z",
+          "supports": "Required population"
+        }
+      ],
+      "confidence": 0.98,
+      "uncertainty": [],
+      "duplicate_group_id": "D001",
+      "duplicate_action": "canonical",
+      "canonical_record_id": "A",
+      "conflict": {
+        "status": "none",
+        "notes": "",
+        "opinion_record_ids": []
+      },
+      "rationale": "Direct randomized evidence for the specified adults, intervention and outcome; canonical journal record.",
+      "rank": 1,
+      "priority_score": 100,
+      "score_formula": "7*question + 5*object + 5*method + 4*evidence + 4*scope; each dimension integer 0..4",
+      "tie_break_rule": "decision, relation, score, confidence, normalized title, original input index"
+    },
+    {
+      "record_id": "A-preprint",
+      "input_id": "A-preprint",
+      "input_index": 2,
+      "title": "Intervention X for condition Z: a randomized trial",
+      "relation": "direct",
+      "decision": "exclude",
+      "evidence_role": "none",
+      "exclusion_reason": "duplicate_variant",
+      "scores": {
+        "question": 4,
+        "object": 4,
+        "method": 4,
+        "evidence": 4,
+        "scope": 4
+      },
+      "evidence": [
+        {
+          "source_path": "$.candidates[1]",
+          "field": "abstract",
+          "quote": "Preprint version.",
+          "supports": "Preprint variant of the same work"
+        }
+      ],
+      "confidence": 0.96,
+      "uncertainty": [],
+      "duplicate_group_id": "D001",
+      "duplicate_action": "variant",
+      "canonical_record_id": "A",
+      "conflict": {
+        "status": "none",
+        "notes": "",
+        "opinion_record_ids": []
+      },
+      "rationale": "Same title and study content as A; retained in the audit but excluded from primary slots as a preprint variant.",
+      "rank": 2,
+      "priority_score": 100,
+      "score_formula": "7*question + 5*object + 5*method + 4*evidence + 4*scope; each dimension integer 0..4",
+      "tie_break_rule": "decision, relation, score, confidence, normalized title, original input index"
+    },
+    {
+      "record_id": "C",
+      "input_id": "C",
+      "input_index": 4,
+      "title": "Methods relevant to intervention X in condition Z",
+      "relation": "indirect",
+      "decision": "keep",
+      "evidence_role": "method_reference",
+      "exclusion_reason": "",
+      "scores": {
+        "question": 2,
+        "object": 3,
+        "method": 3,
+        "evidence": 2,
+        "scope": 4
+      },
+      "evidence": [
+        {
+          "source_path": "$.candidates[3]",
+          "field": "abstract",
+          "quote": "We reviewed laboratory methods related to intervention X in condition Z.",
+          "supports": "Indirect methods reference"
+        }
+      ],
+      "confidence": 0.9,
+      "uncertainty": [],
+      "duplicate_group_id": "",
+      "duplicate_action": "unique",
+      "canonical_record_id": "C",
+      "conflict": {
+        "status": "none",
+        "notes": "",
+        "opinion_record_ids": []
+      },
+      "rationale": "Useful method background but not direct outcome evidence; ranked below direct studies.",
+      "rank": 3,
+      "priority_score": 68,
+      "score_formula": "7*question + 5*object + 5*method + 4*evidence + 4*scope; each dimension integer 0..4",
+      "tie_break_rule": "decision, relation, score, confidence, normalized title, original input index"
+    },
+    {
+      "record_id": "D",
+      "input_id": "D",
+      "input_index": 5,
+      "title": "Observational evidence for intervention X and outcome Y",
+      "relation": "indirect",
+      "decision": "pending",
+      "evidence_role": "none",
+      "exclusion_reason": "",
+      "scores": {
+        "question": 2,
+        "object": 1,
+        "method": 1,
+        "evidence": 0,
+        "scope": 0
+      },
+      "evidence": [
+        {
+          "source_path": "$.candidates[4]",
+          "field": "title",
+          "quote": "Observational evidence for intervention X and outcome Y",
+          "supports": "Title-only relevance signal"
+        }
+      ],
+      "confidence": 0.35,
+      "uncertainty": [
+        "摘要缺失，无法核实研究对象和结果",
+        "年份缺失，无法核实时间范围"
+      ],
+      "duplicate_group_id": "",
+      "duplicate_action": "unique",
+      "canonical_record_id": "D",
+      "conflict": {
+        "status": "none",
+        "notes": "",
+        "opinion_record_ids": []
+      },
+      "rationale": "Title suggests possible relevance but required population and scope metadata are unavailable.",
+      "rank": 4,
+      "priority_score": 24,
+      "score_formula": "7*question + 5*object + 5*method + 4*evidence + 4*scope; each dimension integer 0..4",
+      "tie_break_rule": "decision, relation, score, confidence, normalized title, original input index"
+    },
+    {
+      "record_id": "B",
+      "input_id": "B",
+      "input_index": 3,
+      "title": "Intervention X in pediatric condition Q",
+      "relation": "unrelated",
+      "decision": "exclude",
+      "evidence_role": "none",
+      "exclusion_reason": "wrong_population",
+      "scores": {
+        "question": 0,
+        "object": 0,
+        "method": 1,
+        "evidence": 0,
+        "scope": 4
+      },
+      "evidence": [
+        {
+          "source_path": "$.candidates[2]",
+          "field": "abstract",
+          "quote": "We studied children with condition Q",
+          "supports": "Population and condition mismatch"
+        }
+      ],
+      "confidence": 0.99,
+      "uncertainty": [],
+      "duplicate_group_id": "",
+      "duplicate_action": "unique",
+      "canonical_record_id": "B",
+      "conflict": {
+        "status": "none",
+        "notes": "",
+        "opinion_record_ids": []
+      },
+      "rationale": "The population and condition differ despite the shared intervention keyword.",
+      "rank": 5,
+      "priority_score": 21,
+      "score_formula": "7*question + 5*object + 5*method + 4*evidence + 4*scope; each dimension integer 0..4",
+      "tie_break_rule": "decision, relation, score, confidence, normalized title, original input index"
+    }
+  ],
+  "uncertainty": [
+    {
+      "record_id": "D",
+      "issues": [
+        "摘要缺失，无法核实研究对象和结果",
+        "年份缺失，无法核实时间范围"
+      ],
+      "conflict": {
+        "status": "none",
+        "notes": "",
+        "opinion_record_ids": []
+      }
+    }
+  ]
+}

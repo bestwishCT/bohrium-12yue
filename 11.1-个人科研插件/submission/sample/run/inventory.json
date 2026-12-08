@@ -1,0 +1,24 @@
+{
+  "project_id": "synthetic-runoff-demo",
+  "sources_path": "/Users/chengtao/Documents/qoder-workspace/波尔12月赛/11.1-个人科研插件/submission/sample/sources.json",
+  "source_count": 3,
+  "sources_verified": true,
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "Study A report (synthetic excerpt)",
+      "digest": "786925712169cb2810e1cda88632134b503d31929f4e555da95f1469da2471ac"
+    },
+    {
+      "source_id": "S2",
+      "title": "Study B report (synthetic excerpt)",
+      "digest": "7d4951f79da8d76a8fba44ca8deb07e65572d73e835bf8aaec8143d47d6757df"
+    },
+    {
+      "source_id": "S3",
+      "title": "Study C methods (synthetic excerpt)",
+      "digest": "5389e444ed9422438054461e8f5cd63975a966b8119b0897ffeaa656e390d588"
+    }
+  ],
+  "sources_digest": "45b2eabdcf3043548d89c5b0e3f699112561dcd28ad72139cfa5cb6a69e33d90"
+}

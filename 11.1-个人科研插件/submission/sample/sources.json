@@ -1,0 +1,21 @@
+{
+  "project_id": "synthetic-runoff-demo",
+  "note": "合成脱敏样例：以下摘录为演示虚构文本，不代表任何真实论文或实测数据。",
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "Study A report (synthetic excerpt)",
+      "text": "Study A report, synthetic excerpt for plugin demonstration. Table 2 lists mean metal concentrations in urban runoff. The mean Pb concentration was 12.5 mg/L in urban runoff. The mean Zn concentration was 88.0 ug/L in urban runoff. The dry mass of sediment was 12.5 mg per sample."
+    },
+    {
+      "source_id": "S2",
+      "title": "Study B report (synthetic excerpt)",
+      "text": "Study B report, synthetic excerpt for plugin demonstration. In peri-urban catchments the mean Pb concentration was 0.004 mg/mL. The mean Zn concentration was 0.12 ug/mL. Values are reported per litre of runoff."
+    },
+    {
+      "source_id": "S3",
+      "title": "Study C methods (synthetic excerpt)",
+      "text": "Study C methods, synthetic excerpt for plugin demonstration. During the batch adsorption tests the median contact time was 45 min and the shaker speed was fixed."
+    }
+  ]
+}

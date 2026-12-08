@@ -1,0 +1,42 @@
+{
+  "case_id": "synthetic-citation-001",
+  "task": "对以下合成稿件完成引用与事实核验，逐条给出位置、判定、严重度与修改建议。本文件为本地合成测试输入，不是正式案例。",
+  "manuscript": [
+    {
+      "section_id": "abstract",
+      "title": "摘要",
+      "text": "本研究报告药物A对高血压患者的疗效。共纳入 120 例患者。主要终点达标率显著提高[1]。"
+    },
+    {
+      "section_id": "methods",
+      "title": "方法",
+      "text": "本研究为随机对照试验。样本量为 118。采用双盲设计，主要终点为治疗 12 周后的血压达标率。"
+    },
+    {
+      "section_id": "results",
+      "title": "结果",
+      "text": "治疗组达标率为 70%，对照组为 45%（p = 0.03）。既往研究也报道了类似结果[2]。另有研究证实该药物在所有人群中均有效[3]。"
+    },
+    {
+      "section_id": "discussion",
+      "title": "讨论",
+      "text": "综上，药物A可推广至全部人群[4]。未来需要更大规模的多中心验证。"
+    }
+  ],
+  "references": [
+    {
+      "ref_id": "1",
+      "entry": "Smith J, et al. Drug A versus placebo in hypertension: a randomized trial. J Hypertens. 2020.",
+      "source_text": "In this randomized trial, the primary endpoint was met in 70% of patients receiving drug A versus 45% with placebo (p = 0.03). Adverse events were mild."
+    },
+    {
+      "ref_id": "2",
+      "entry": "Lee K, et al. Antihypertensive effects of drug A: an observational cohort. Clin Pharmacol. 2021."
+    },
+    {
+      "ref_id": "3",
+      "entry": "Garcia M, et al. Drug A in elderly patients: a placebo-controlled study. Geriatr Med. 2019.",
+      "source_text": "Drug A showed no benefit over placebo in elderly patients. The primary endpoint was not met (p = 0.61)."
+    }
+  ]
+}

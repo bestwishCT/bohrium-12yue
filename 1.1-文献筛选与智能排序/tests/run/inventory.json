@@ -1,0 +1,123 @@
+{
+  "case_id": "synthetic-suite-001",
+  "candidate_source_path": "$.candidates",
+  "candidate_count": 5,
+  "output_contract": {
+    "required": [
+      "case_id",
+      "status",
+      "ranked_records",
+      "uncertainty"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "A",
+      "input_id": "A",
+      "input_index": 1,
+      "source_path": "$.candidates[0]",
+      "title": "Intervention X for condition Z: a randomized trial",
+      "abstract": "We enrolled adults with condition Z and compared intervention X with placebo. The primary outcome was Y.",
+      "doi": "10.0001/demo",
+      "year": "2025",
+      "venue": "",
+      "url": "",
+      "publication_type": "",
+      "metadata_missing": [],
+      "original": {
+        "record_id": "A",
+        "title": "Intervention X for condition Z: a randomized trial",
+        "abstract": "We enrolled adults with condition Z and compared intervention X with placebo. The primary outcome was Y.",
+        "year": 2025,
+        "doi": "10.0001/demo"
+      },
+      "duplicate_group_id": "D001"
+    },
+    {
+      "record_id": "A-preprint",
+      "input_id": "A-preprint",
+      "input_index": 2,
+      "source_path": "$.candidates[1]",
+      "title": "Intervention X for condition Z: a randomized trial",
+      "abstract": "We enrolled adults with condition Z and compared intervention X with placebo. The primary outcome was Y. Preprint version.",
+      "doi": "",
+      "year": "2024",
+      "venue": "",
+      "url": "",
+      "publication_type": "",
+      "metadata_missing": [],
+      "original": {
+        "record_id": "A-preprint",
+        "title": "Intervention X for condition Z: a randomized trial",
+        "abstract": "We enrolled adults with condition Z and compared intervention X with placebo. The primary outcome was Y. Preprint version.",
+        "year": 2024
+      },
+      "duplicate_group_id": "D001"
+    },
+    {
+      "record_id": "B",
+      "input_id": "B",
+      "input_index": 3,
+      "source_path": "$.candidates[2]",
+      "title": "Intervention X in pediatric condition Q",
+      "abstract": "We studied children with condition Q and measured growth, not outcome Y.",
+      "doi": "",
+      "year": "2025",
+      "venue": "",
+      "url": "",
+      "publication_type": "",
+      "metadata_missing": [],
+      "original": {
+        "record_id": "B",
+        "title": "Intervention X in pediatric condition Q",
+        "abstract": "We studied children with condition Q and measured growth, not outcome Y.",
+        "year": 2025
+      },
+      "duplicate_group_id": ""
+    },
+    {
+      "record_id": "C",
+      "input_id": "C",
+      "input_index": 4,
+      "source_path": "$.candidates[3]",
+      "title": "Methods relevant to intervention X in condition Z",
+      "abstract": "We reviewed laboratory methods related to intervention X in condition Z.",
+      "doi": "",
+      "year": "2023",
+      "venue": "",
+      "url": "",
+      "publication_type": "",
+      "metadata_missing": [],
+      "original": {
+        "record_id": "C",
+        "title": "Methods relevant to intervention X in condition Z",
+        "abstract": "We reviewed laboratory methods related to intervention X in condition Z.",
+        "year": 2023
+      },
+      "duplicate_group_id": ""
+    },
+    {
+      "record_id": "D",
+      "input_id": "D",
+      "input_index": 5,
+      "source_path": "$.candidates[4]",
+      "title": "Observational evidence for intervention X and outcome Y",
+      "abstract": "",
+      "doi": "",
+      "year": "",
+      "venue": "",
+      "url": "",
+      "publication_type": "",
+      "metadata_missing": [
+        "abstract",
+        "year"
+      ],
+      "original": {
+        "record_id": "D",
+        "title": "Observational evidence for intervention X and outcome Y",
+        "year": null
+      },
+      "duplicate_group_id": ""
+    }
+  ]
+}

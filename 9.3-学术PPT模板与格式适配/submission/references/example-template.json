@@ -1,0 +1,20 @@
+{
+  "_comment": "合成示意模板规范（非正式案例答案）。用 templatefit.py maketemplate --spec 本文件 --out template.pptx 生成真实母版/版式/主题包；可替换单位名、主题色与几何后复用。",
+  "name": "UnitSeminar",
+  "width": 12192000,
+  "height": 6858000,
+  "theme": {"name": "UnitSeminar", "latin": "Calibri", "ea": "SimSun", "accent1": "1F4E79"},
+  "layouts": [
+    {"name": "Title", "placeholders": [
+      {"type": "title", "x": 838200, "y": 2200000, "cx": 10515600, "cy": 1600000, "sz": 3200}]},
+    {"name": "Content", "placeholders": [
+      {"type": "title", "x": 457200, "y": 274638, "cx": 11277600, "cy": 900000, "sz": 2800},
+      {"type": "body", "idx": 1, "x": 457200, "y": 1350000, "cx": 11277600, "cy": 4600000, "sz": 1800}]}
+  ],
+  "master_shapes": [
+    {"name": "Footer", "text": "某某单位 学术汇报模板 · 统一版式", "x": 457200, "y": 6450000,
+     "cx": 8000000, "cy": 300000, "sz": 1000, "color": "808080"},
+    {"name": "Logo", "text": "UNIT", "x": 10800000, "y": 6450000,
+     "cx": 900000, "cy": 300000, "sz": 1000, "color": "1F4E79"}
+  ]
+}

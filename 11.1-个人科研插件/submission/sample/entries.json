@@ -1,0 +1,52 @@
+[
+  {
+    "entry_id": "E1",
+    "source_id": "S1",
+    "variable": "Pb_concentration",
+    "value": 12.5,
+    "unit": "mg/L",
+    "locator": "Table 2, Pb row, mean column",
+    "quote": "The mean Pb concentration was 12.5 mg/L in urban runoff.",
+    "note": "urban runoff, study A"
+  },
+  {
+    "entry_id": "E2",
+    "source_id": "S2",
+    "variable": "Pb_concentration",
+    "value": 0.004,
+    "unit": "mg/mL",
+    "locator": "Section 3.2, peri-urban catchments",
+    "quote": "the mean Pb concentration was 0.004 mg/mL",
+    "note": "reported in mg/mL; normalized to mg/L by the script"
+  },
+  {
+    "entry_id": "E3",
+    "source_id": "S1",
+    "variable": "Zn_concentration",
+    "value": 88.0,
+    "unit": "ug/L",
+    "locator": "Table 2, Zn row, mean column",
+    "quote": "The mean Zn concentration was 88.0 ug/L in urban runoff.",
+    "note": ""
+  },
+  {
+    "entry_id": "E4",
+    "source_id": "S2",
+    "variable": "Zn_concentration",
+    "value": 0.12,
+    "unit": "ug/mL",
+    "locator": "Section 3.2, peri-urban catchments",
+    "quote": "The mean Zn concentration was 0.12 ug/mL.",
+    "note": "0.12 ug/mL equals 120 ug/L"
+  },
+  {
+    "entry_id": "E5",
+    "source_id": "S3",
+    "variable": "contact_time",
+    "value": 45,
+    "unit": "min",
+    "locator": "Methods, batch adsorption tests",
+    "quote": "the median contact time was 45 min",
+    "note": ""
+  }
+]

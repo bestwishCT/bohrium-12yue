@@ -1,0 +1,82 @@
+{
+  "version": "1.0.0",
+  "judgments": ["supported", "concern", "not_reported", "not_assessable"],
+  "bias_states": ["definite", "probable", "no_sign", "insufficient"],
+  "grade_rule": "all dimensions not_assessable -> insufficient_evidence; else any critical dimension judged concern -> high; else any concern, or any critical dimension not_reported -> moderate; else low",
+  "study_types": {
+    "randomized_trial": {
+      "label": "Randomized controlled trial",
+      "dimensions": [
+        {"id": "design_randomization", "label": "Randomization sequence and allocation concealment", "critical": true, "fulltext_required": true, "evidence_hint": "Methods: how the allocation sequence was generated and concealed"},
+        {"id": "design_blinding", "label": "Blinding of participants, personnel and outcome assessors", "critical": false, "fulltext_required": true, "evidence_hint": "Methods: who was blinded and how"},
+        {"id": "sample_power", "label": "Sample size and power justification", "critical": false, "fulltext_required": true, "evidence_hint": "Methods: target sample size, power calculation, actual enrollment"},
+        {"id": "outcomes_measurement", "label": "Outcome definitions and measurement validity", "critical": true, "fulltext_required": false, "evidence_hint": "Primary/secondary outcome definitions, instruments, time points"},
+        {"id": "statistics_analysis", "label": "Statistical analysis appropriateness and missing data handling", "critical": true, "fulltext_required": true, "evidence_hint": "Analysis population (ITT/per-protocol), models, missing data"},
+        {"id": "reporting_completeness", "label": "Reporting completeness: flow, baseline, harms", "critical": false, "fulltext_required": true, "evidence_hint": "Participant flow, baseline table, adverse events"},
+        {"id": "conclusion_support", "label": "Conclusions supported by the reported results", "critical": true, "fulltext_required": false, "evidence_hint": "Compare conclusion statements with effect sizes and uncertainty"}
+      ],
+      "bias_domains": [
+        {"id": "selection", "label": "Selection bias (randomization/concealment)"},
+        {"id": "performance", "label": "Performance bias (blinding of care)"},
+        {"id": "detection", "label": "Detection bias (blinding of assessment)"},
+        {"id": "attrition", "label": "Attrition bias (incomplete outcome data)"},
+        {"id": "reporting", "label": "Selective reporting bias"}
+      ]
+    },
+    "observational_cohort": {
+      "label": "Observational cohort / case-control study",
+      "dimensions": [
+        {"id": "design_selection", "label": "Cohort selection and follow-up definition", "critical": true, "fulltext_required": true, "evidence_hint": "Eligibility, recruitment source, follow-up window"},
+        {"id": "confounding_control", "label": "Confounding measurement and control", "critical": true, "fulltext_required": true, "evidence_hint": "Covariates, matching, adjustment or stratification"},
+        {"id": "exposure_measurement", "label": "Exposure definition and measurement", "critical": false, "fulltext_required": true, "evidence_hint": "How exposure was ascertained and validated"},
+        {"id": "outcome_measurement", "label": "Outcome ascertainment validity", "critical": true, "fulltext_required": false, "evidence_hint": "Outcome source, adjudication, validation"},
+        {"id": "statistics_analysis", "label": "Statistical analysis and sensitivity analyses", "critical": true, "fulltext_required": true, "evidence_hint": "Models, effect measures, sensitivity analyses"},
+        {"id": "reporting_completeness", "label": "Reporting completeness: flow, missing data, limitations", "critical": false, "fulltext_required": true, "evidence_hint": "Participant counts, missingness, stated limitations"},
+        {"id": "conclusion_support", "label": "Conclusions supported by the reported results", "critical": true, "fulltext_required": false, "evidence_hint": "Causal language vs observational design"}
+      ],
+      "bias_domains": [
+        {"id": "selection", "label": "Selection bias into the cohort"},
+        {"id": "confounding", "label": "Residual confounding"},
+        {"id": "measurement", "label": "Exposure/outcome misclassification"},
+        {"id": "attrition", "label": "Loss to follow-up bias"},
+        {"id": "reporting", "label": "Selective reporting bias"}
+      ]
+    },
+    "systematic_review": {
+      "label": "Systematic review / meta-analysis",
+      "dimensions": [
+        {"id": "protocol_registration", "label": "Protocol registration and deviations", "critical": false, "fulltext_required": true, "evidence_hint": "PROSPERO or equivalent registration, protocol deviations"},
+        {"id": "search_comprehensiveness", "label": "Search comprehensiveness and reproducibility", "critical": true, "fulltext_required": true, "evidence_hint": "Databases, full search strings, dates, grey literature"},
+        {"id": "selection_criteria", "label": "Eligibility criteria and study selection process", "critical": true, "fulltext_required": false, "evidence_hint": "Inclusion/exclusion criteria, dual screening"},
+        {"id": "data_extraction", "label": "Data extraction process and accuracy", "critical": false, "fulltext_required": true, "evidence_hint": "Dual extraction, piloting, discrepancy resolution"},
+        {"id": "risk_of_bias_assessment", "label": "Risk-of-bias assessment of included studies", "critical": true, "fulltext_required": true, "evidence_hint": "Tool used, per-study judgments"},
+        {"id": "synthesis_methods", "label": "Synthesis methods and heterogeneity handling", "critical": true, "fulltext_required": true, "evidence_hint": "Model choice, heterogeneity statistics, subgroup/sensitivity plans"},
+        {"id": "reporting_completeness", "label": "Reporting completeness: flow, funding, conflicts", "critical": false, "fulltext_required": true, "evidence_hint": "PRISMA flow, funding and conflict statements"}
+      ],
+      "bias_domains": [
+        {"id": "search", "label": "Incomplete search / publication bias"},
+        {"id": "selection", "label": "Study selection bias"},
+        {"id": "extraction", "label": "Data extraction bias"},
+        {"id": "synthesis", "label": "Inappropriate synthesis / heterogeneity"},
+        {"id": "reporting", "label": "Selective outcome reporting"}
+      ]
+    },
+    "methods_paper": {
+      "label": "Methods / tool / benchmark paper",
+      "dimensions": [
+        {"id": "problem_definition", "label": "Problem definition and scope clarity", "critical": false, "fulltext_required": false, "evidence_hint": "Task statement, inputs/outputs, intended use"},
+        {"id": "method_description", "label": "Method description sufficient for understanding", "critical": true, "fulltext_required": true, "evidence_hint": "Algorithm/model details, assumptions, parameters"},
+        {"id": "validation_design", "label": "Validation design and data provenance", "critical": true, "fulltext_required": true, "evidence_hint": "Datasets, splits, ground truth, leakage controls"},
+        {"id": "baselines_comparison", "label": "Baselines and fair comparison", "critical": false, "fulltext_required": true, "evidence_hint": "Compared methods, identical conditions, statistical testing"},
+        {"id": "reproducibility", "label": "Reproducibility artifacts: code, data, settings", "critical": false, "fulltext_required": true, "evidence_hint": "Availability statements, hyperparameters, seeds"},
+        {"id": "limitations_reporting", "label": "Limitations and failure cases reported", "critical": false, "fulltext_required": false, "evidence_hint": "Stated limitations, negative results"},
+        {"id": "conclusion_support", "label": "Claims supported by the reported evidence", "critical": true, "fulltext_required": false, "evidence_hint": "Claim strength vs measured results"}
+      ],
+      "bias_domains": [
+        {"id": "validation", "label": "Validation leakage or circular evaluation"},
+        {"id": "benchmark_selection", "label": "Cherry-picked benchmarks or baselines"},
+        {"id": "overclaiming", "label": "Overclaiming beyond measured scope"}
+      ]
+    }
+  }
+}

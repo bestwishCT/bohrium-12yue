@@ -1,0 +1,29 @@
+{
+  "member_id": "alice",
+  "decisions": [
+    {
+      "record_id": "R1",
+      "decision": "keep",
+      "reason": "directly measures park use change during the lockdown period",
+      "quote": "changes in urban park visits during lockdown"
+    },
+    {
+      "record_id": "R2",
+      "decision": "keep",
+      "reason": "wellbeing outcome is relevant to the review question",
+      "quote": "linked residential green space to self-reported wellbeing"
+    },
+    {
+      "record_id": "R3",
+      "decision": "exclude",
+      "reason": "noise mapping, not green space use",
+      "quote": "mapped traffic noise levels near park entrances"
+    },
+    {
+      "record_id": "R4",
+      "decision": "exclude",
+      "reason": "schoolyard setting is outside the urban park scope",
+      "quote": "described schoolyard greening and outdoor lesson frequency"
+    }
+  ]
+}

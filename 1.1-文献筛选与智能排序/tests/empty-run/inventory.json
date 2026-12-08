@@ -1,0 +1,14 @@
+{
+  "case_id": "synthetic-empty-001",
+  "candidate_source_path": "$.candidates",
+  "candidate_count": 0,
+  "output_contract": {
+    "required": [
+      "case_id",
+      "status",
+      "ranked_records",
+      "uncertainty"
+    ]
+  },
+  "records": []
+}

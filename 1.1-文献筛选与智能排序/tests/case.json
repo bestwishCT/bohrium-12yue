@@ -1,0 +1,40 @@
+{
+  "case_id": "synthetic-suite-001",
+  "research_question": "Does intervention X improve outcome Y in adults with condition Z?",
+  "output_contract": {
+    "required": ["case_id", "status", "ranked_records", "uncertainty"]
+  },
+  "k": 2,
+  "candidates": [
+    {
+      "record_id": "A",
+      "title": "Intervention X for condition Z: a randomized trial",
+      "abstract": "We enrolled adults with condition Z and compared intervention X with placebo. The primary outcome was Y.",
+      "year": 2025,
+      "doi": "10.0001/demo"
+    },
+    {
+      "record_id": "A-preprint",
+      "title": "Intervention X for condition Z: a randomized trial",
+      "abstract": "We enrolled adults with condition Z and compared intervention X with placebo. The primary outcome was Y. Preprint version.",
+      "year": 2024
+    },
+    {
+      "record_id": "B",
+      "title": "Intervention X in pediatric condition Q",
+      "abstract": "We studied children with condition Q and measured growth, not outcome Y.",
+      "year": 2025
+    },
+    {
+      "record_id": "C",
+      "title": "Methods relevant to intervention X in condition Z",
+      "abstract": "We reviewed laboratory methods related to intervention X in condition Z.",
+      "year": 2023
+    },
+    {
+      "record_id": "D",
+      "title": "Observational evidence for intervention X and outcome Y",
+      "year": null
+    }
+  ]
+}

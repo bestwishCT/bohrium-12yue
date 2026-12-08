@@ -1,0 +1,118 @@
+{
+  "case_id": "synthetic-methods-001",
+  "material_source_path": "$.manuscript",
+  "material_selection_verified": true,
+  "output_contract": null,
+  "sections": [
+    {
+      "section_id": "abstract",
+      "title": "摘要",
+      "text": "本研究分析体重指数与高血压的关系。共纳入 500 名参与者。BMI 与血压显著相关（p = 0.03），说明肥胖导致高血压。",
+      "char_count": 62,
+      "sentence_count": 3
+    },
+    {
+      "section_id": "methods",
+      "title": "方法",
+      "text": "本研究为横断面观察性研究。样本量为 480。采用 Pearson 相关分析。对 12 个结局进行多重比较。",
+      "char_count": 53,
+      "sentence_count": 4
+    },
+    {
+      "section_id": "results",
+      "title": "结果",
+      "text": "BMI 与收缩压相关系数 r = 0.42（p = 0.03）。次要结局 p = 0.21，差异显著。",
+      "char_count": 51,
+      "sentence_count": 2
+    },
+    {
+      "section_id": "discussion",
+      "title": "讨论",
+      "text": "横断面数据表明肥胖导致高血压，因此应推广减重干预。p = 0.21 证明减重无效。p = 0.04 出现的概率为 96%，说明假说为真。",
+      "char_count": 68,
+      "sentence_count": 3
+    }
+  ],
+  "lint_flags": [
+    {
+      "lint_id": "L001",
+      "kind": "correlation_causation",
+      "section_id": "abstract",
+      "locator": "abstract#sent3",
+      "quote": "BMI 与血压显著相关（p = 0.03），说明肥胖导致高血压。"
+    },
+    {
+      "lint_id": "L002",
+      "kind": "observational_causal_claim",
+      "section_id": "discussion",
+      "locator": "discussion#sent1",
+      "quote": "横断面数据表明肥胖导致高血压，因此应推广减重干预。"
+    },
+    {
+      "lint_id": "L003",
+      "kind": "p_significance_mismatch",
+      "section_id": "results",
+      "locator": "results#sent2",
+      "quote": "次要结局 p = 0.21，差异显著。",
+      "p_value": 0.21
+    },
+    {
+      "lint_id": "L004",
+      "kind": "p_nonsignificant_as_proof",
+      "section_id": "discussion",
+      "locator": "discussion#sent2",
+      "quote": "p = 0.21 证明减重无效。",
+      "p_value": 0.21
+    },
+    {
+      "lint_id": "L005",
+      "kind": "p_probability_misread",
+      "section_id": "discussion",
+      "locator": "discussion#sent3",
+      "quote": "p = 0.04 出现的概率为 96%，说明假说为真。"
+    },
+    {
+      "lint_id": "L006",
+      "kind": "multiple_comparisons_uncorrected",
+      "section_id": "methods",
+      "locator": "methods#sent4",
+      "quote": "对 12 个结局进行多重比较。"
+    },
+    {
+      "lint_id": "L007",
+      "kind": "sample_size_justification_missing",
+      "section_id": "methods",
+      "locator": "methods#sent2",
+      "quote": "样本量为 480。"
+    },
+    {
+      "lint_id": "L008",
+      "kind": "numeric_inconsistency",
+      "label": "sample_size",
+      "section_id": "abstract",
+      "locator": "cross-section",
+      "quote": "共纳入 500",
+      "values": [
+        "480",
+        "500"
+      ],
+      "occurrences": [
+        {
+          "value": "500",
+          "section_id": "abstract",
+          "quote": "共纳入 500"
+        },
+        {
+          "value": "500",
+          "section_id": "abstract",
+          "quote": "500 名参与者"
+        },
+        {
+          "value": "480",
+          "section_id": "methods",
+          "quote": "样本量为 480"
+        }
+      ]
+    }
+  ]
+}

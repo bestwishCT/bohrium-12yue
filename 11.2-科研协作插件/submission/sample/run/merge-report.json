@@ -1,0 +1,64 @@
+{
+  "project_id": "synthetic-greenspace-review",
+  "status": "complete",
+  "missing_members": [],
+  "candidate_count": 4,
+  "agreement_count": 2,
+  "agreements": [
+    "R1",
+    "R3"
+  ],
+  "disagreements": [
+    {
+      "record_id": "R2",
+      "title": "Green space and wellbeing (synthetic)",
+      "abstract": "This synthetic survey linked residential green space to self-reported wellbeing in adults.",
+      "positions": {
+        "alice": {
+          "record_id": "R2",
+          "decision": "keep",
+          "reason": "wellbeing outcome is relevant to the review question",
+          "quote": "linked residential green space to self-reported wellbeing"
+        },
+        "bob": {
+          "record_id": "R2",
+          "decision": "exclude",
+          "reason": "residential exposure is outside the park-use scope",
+          "quote": "linked residential green space to self-reported wellbeing"
+        }
+      }
+    },
+    {
+      "record_id": "R4",
+      "title": "Schoolyard greening (synthetic)",
+      "abstract": "This synthetic case study described schoolyard greening and outdoor lesson frequency.",
+      "positions": {
+        "alice": {
+          "record_id": "R4",
+          "decision": "exclude",
+          "reason": "schoolyard setting is outside the urban park scope",
+          "quote": "described schoolyard greening and outdoor lesson frequency"
+        },
+        "bob": {
+          "record_id": "R4",
+          "decision": "keep",
+          "reason": "children's green space use answers the second review question",
+          "quote": "described schoolyard greening and outdoor lesson frequency"
+        }
+      }
+    }
+  ],
+  "pending_records": [],
+  "finals": {
+    "R2": {
+      "decision": "exclude",
+      "reason": "讨论后认定居住区绿地暴露不属于公园使用范围",
+      "resolved_by": "carol"
+    },
+    "R4": {
+      "decision": "keep",
+      "reason": "讨论后同意儿童绿地使用纳入第二个研究问题",
+      "resolved_by": "carol"
+    }
+  }
+}

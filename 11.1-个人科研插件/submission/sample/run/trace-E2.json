@@ -1,0 +1,19 @@
+{
+  "status": "traced",
+  "entry": {
+    "entry_id": "E2",
+    "source_id": "S2",
+    "variable": "Pb_concentration",
+    "value": 0.004,
+    "unit": "mg/mL",
+    "dimension": "mass_concentration",
+    "canonical_unit": "mg/L",
+    "normalized_value": 4.0,
+    "locator": "Section 3.2, peri-urban catchments",
+    "quote": "the mean Pb concentration was 0.004 mg/mL",
+    "note": "reported in mg/mL; normalized to mg/L by the script"
+  },
+  "source_title": "Study B report (synthetic excerpt)",
+  "source_text": "Study B report, synthetic excerpt for plugin demonstration. In peri-urban catchments the mean Pb concentration was 0.004 mg/mL. The mean Zn concentration was 0.12 ug/mL. Values are reported per litre of runoff.",
+  "quote_offset": 85
+}

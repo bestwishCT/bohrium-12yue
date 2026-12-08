@@ -1,0 +1,32 @@
+{
+  "case_id": "synthetic-empty-001",
+  "status": "complete",
+  "summary": {
+    "input_count": 0,
+    "decision_count": 0,
+    "keep_count": 0,
+    "pending_count": 0,
+    "exclude_count": 0,
+    "primary_count": 0,
+    "requested_k": null,
+    "k_rule": "No truncation requested; return all decisions."
+  },
+  "ranking_policy": {
+    "scale": "0-100",
+    "weights": {
+      "question": 7,
+      "object": 5,
+      "method": 5,
+      "evidence": 4,
+      "scope": 4
+    },
+    "dimension_range": "0-4",
+    "ties": "Preserve explicit tie groups; apply stated deterministic tie-break only for display order."
+  },
+  "primary_records": [],
+  "pending_records": [],
+  "excluded_records": [],
+  "ties": [],
+  "ranked_records": [],
+  "uncertainty": []
+}

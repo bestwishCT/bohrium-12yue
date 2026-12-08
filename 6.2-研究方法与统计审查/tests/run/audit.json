@@ -1,0 +1,380 @@
+{
+  "case_id": "synthetic-methods-001",
+  "status": "complete",
+  "summary": {
+    "section_count": 4,
+    "lint_flag_count": 8,
+    "finding_count": 8,
+    "issue_count": 7,
+    "needs_recheck_count": 1,
+    "pass_count": 0,
+    "unchecked_facets": [],
+    "unchecked_categories": []
+  },
+  "findings": [
+    {
+      "finding_id": "F-D01",
+      "facet": "statistical_methods",
+      "category": "statistical_reporting",
+      "defect_nature": "misuse",
+      "status": "issue",
+      "verdict": "error",
+      "severity": "critical",
+      "severity_basis": "把相关当因果直接动摇主结论，且影响干预建议。",
+      "location": {
+        "section_id": "abstract",
+        "locator": "abstract#sent3",
+        "quote": "BMI 与血压显著相关（p = 0.03），说明肥胖导致高血压。"
+      },
+      "evidence": [
+        {
+          "section_id": "abstract",
+          "quote": "BMI 与血压显著相关（p = 0.03），说明肥胖导致高血压。"
+        }
+      ],
+      "basis": "同一句先报告相关，再推出因果结论；相关分析不能识别因果方向。",
+      "suggestion": "将'说明肥胖导致高血压'改为'BMI 与血压呈正相关，因果关系需纵向或干预研究验证'。",
+      "missing_info": ""
+    },
+    {
+      "finding_id": "F-D02",
+      "facet": "research_design",
+      "category": "argument_chain",
+      "defect_nature": "misuse",
+      "status": "issue",
+      "verdict": "error",
+      "severity": "major",
+      "severity_basis": "",
+      "location": {
+        "section_id": "discussion",
+        "locator": "discussion#sent1",
+        "quote": "横断面数据表明肥胖导致高血压，因此应推广减重干预。"
+      },
+      "evidence": [
+        {
+          "section_id": "discussion",
+          "quote": "横断面数据表明肥胖导致高血压，因此应推广减重干预。"
+        },
+        {
+          "section_id": "methods",
+          "quote": "本研究为横断面观察性研究。"
+        }
+      ],
+      "basis": "方法明确为横断面观察性设计，讨论却给出因果结论并推广干预，设计回答不了该结论。",
+      "suggestion": "删除因果表述与干预推广建议，改为关联性描述并说明设计局限。",
+      "missing_info": ""
+    },
+    {
+      "finding_id": "F-S01",
+      "facet": "results_reporting",
+      "category": "statistical_reporting",
+      "defect_nature": "misuse",
+      "status": "issue",
+      "verdict": "error",
+      "severity": "major",
+      "severity_basis": "",
+      "location": {
+        "section_id": "results",
+        "locator": "results#sent2",
+        "quote": "次要结局 p = 0.21，差异显著。"
+      },
+      "evidence": [
+        {
+          "section_id": "results",
+          "quote": "次要结局 p = 0.21，差异显著。"
+        }
+      ],
+      "basis": "p = 0.21 大于常用 α = 0.05，与'差异显著'表述矛盾。",
+      "suggestion": "改为'差异无统计学意义（p = 0.21）'，或核对原始检验输出后更正数值。",
+      "missing_info": ""
+    },
+    {
+      "finding_id": "F-S02",
+      "facet": "results_reporting",
+      "category": "statistical_reporting",
+      "defect_nature": "misuse",
+      "status": "issue",
+      "verdict": "error",
+      "severity": "major",
+      "severity_basis": "",
+      "location": {
+        "section_id": "discussion",
+        "locator": "discussion#sent2",
+        "quote": "p = 0.21 证明减重无效。"
+      },
+      "evidence": [
+        {
+          "section_id": "discussion",
+          "quote": "p = 0.21 证明减重无效。"
+        }
+      ],
+      "basis": "p > 0.05 只能说明未检出差异，不能证明无效；把不显著当等效证明是 p 值误读。",
+      "suggestion": "改为'未检出统计学差异，尚不能排除有效应，需等效性检验或更大样本'。",
+      "missing_info": ""
+    },
+    {
+      "finding_id": "F-S03",
+      "facet": "statistical_methods",
+      "category": "statistical_reporting",
+      "defect_nature": "misuse",
+      "status": "issue",
+      "verdict": "error",
+      "severity": "major",
+      "severity_basis": "",
+      "location": {
+        "section_id": "discussion",
+        "locator": "discussion#sent3",
+        "quote": "p = 0.04 出现的概率为 96%，说明假说为真。"
+      },
+      "evidence": [
+        {
+          "section_id": "discussion",
+          "quote": "p = 0.04 出现的概率为 96%，说明假说为真。"
+        }
+      ],
+      "basis": "p 值不是假说为真的概率；1 - p 也不是备择假设成立概率，属典型 p 值误读。",
+      "suggestion": "删除概率化表述，改为'在 α = 0.05 下拒绝原假设'，并报告效应量与置信区间。",
+      "missing_info": ""
+    },
+    {
+      "finding_id": "F-M01",
+      "facet": "statistical_methods",
+      "category": "statistical_reporting",
+      "defect_nature": "not_reported",
+      "status": "issue",
+      "verdict": "convention_issue",
+      "severity": "major",
+      "severity_basis": "",
+      "location": {
+        "section_id": "methods",
+        "locator": "methods#sent4",
+        "quote": "对 12 个结局进行多重比较。"
+      },
+      "evidence": [
+        {
+          "section_id": "methods",
+          "quote": "对 12 个结局进行多重比较。"
+        }
+      ],
+      "basis": "材料声明对 12 个结局做多重比较，但全文未见任何校正方法说明；属报告缺失，不断言作者未做校正。",
+      "suggestion": "请作者补充校正方法（如 Bonferroni/FDR）及校正后 p 值，或说明未校正的理由。",
+      "missing_info": ""
+    },
+    {
+      "finding_id": "F-M02",
+      "facet": "sample_size_power",
+      "category": "statistical_reporting",
+      "defect_nature": "not_reported",
+      "status": "needs_recheck",
+      "verdict": "insufficient_evidence",
+      "severity": "minor",
+      "severity_basis": "",
+      "location": {
+        "section_id": "methods",
+        "locator": "methods#sent2",
+        "quote": "样本量为 480。"
+      },
+      "evidence": [
+        {
+          "section_id": "methods",
+          "quote": "样本量为 480。"
+        }
+      ],
+      "basis": "材料报告了样本量但未提供估算依据；无法判断效能是否充足，标待复核而非错误。",
+      "suggestion": "请作者补充样本量估算（预期效应量、α、把握度）或说明为便利样本。",
+      "missing_info": "样本量估算依据（预期效应量、显著性水平、把握度）"
+    },
+    {
+      "finding_id": "F-N01",
+      "facet": "results_reporting",
+      "category": "fact_verification",
+      "defect_nature": "inconsistent",
+      "status": "issue",
+      "verdict": "error",
+      "severity": "major",
+      "severity_basis": "",
+      "location": {
+        "section_id": "methods",
+        "locator": "methods#sent2",
+        "quote": "样本量为 480。"
+      },
+      "evidence": [
+        {
+          "section_id": "abstract",
+          "quote": "共纳入 500 名参与者。"
+        },
+        {
+          "section_id": "methods",
+          "quote": "样本量为 480。"
+        }
+      ],
+      "basis": "摘要样本量 500 与方法样本量 480 不一致，正文未说明剔除或失访。",
+      "suggestion": "核对原始入组记录，统一两处样本量并说明差额原因。",
+      "missing_info": ""
+    }
+  ],
+  "facet_coverage": [
+    {
+      "facet": "research_design",
+      "checked": true,
+      "note": "横断面设计与因果结论不匹配已报告；本材料无分组干预，对照与盲法不适用。",
+      "finding_ids": [
+        "F-D02"
+      ]
+    },
+    {
+      "facet": "variable_definition",
+      "checked": true,
+      "note": "BMI 与血压的定义、测量在材料中口径一致，未发现变量定义缺陷。",
+      "finding_ids": []
+    },
+    {
+      "facet": "statistical_methods",
+      "checked": true,
+      "note": "相关分析、多重比较与 p 值解读已逐项检查。",
+      "finding_ids": [
+        "F-D01",
+        "F-S03",
+        "F-M01"
+      ]
+    },
+    {
+      "facet": "sample_size_power",
+      "checked": true,
+      "note": "样本量估算依据缺失，标待复核。",
+      "finding_ids": [
+        "F-M02"
+      ]
+    },
+    {
+      "facet": "results_reporting",
+      "checked": true,
+      "note": "显著性表述、p 值与跨章节数值一致性已检查。",
+      "finding_ids": [
+        "F-S01",
+        "F-S02",
+        "F-N01"
+      ]
+    }
+  ],
+  "category_coverage": [
+    {
+      "category": "fact_verification",
+      "checked": true,
+      "note": "样本量跨章节矛盾已报告。",
+      "finding_ids": [
+        "F-N01"
+      ]
+    },
+    {
+      "category": "citation_support",
+      "checked": true,
+      "note": "材料未含引用标记与参考文献列表，无引用可判。",
+      "finding_ids": []
+    },
+    {
+      "category": "method_design",
+      "checked": true,
+      "note": "设计类型与结论匹配性问题见论证链条目 F-D02。",
+      "finding_ids": []
+    },
+    {
+      "category": "statistical_reporting",
+      "checked": true,
+      "note": "统计口径与 p 值问题集中报告。",
+      "finding_ids": [
+        "F-D01",
+        "F-S01",
+        "F-S02",
+        "F-S03",
+        "F-M01",
+        "F-M02"
+      ]
+    },
+    {
+      "category": "argument_chain",
+      "checked": true,
+      "note": "观察性设计推出因果结论属论证链缺陷。",
+      "finding_ids": [
+        "F-D02"
+      ]
+    },
+    {
+      "category": "academic_norms",
+      "checked": true,
+      "note": "已检查材料可见内容；伦理与利益冲突声明段落未提供，范围受限已记入不确定性。",
+      "finding_ids": []
+    }
+  ],
+  "lint_dispositions": [
+    {
+      "lint_id": "L001",
+      "disposition": "confirmed",
+      "rationale": "同句相关表述直接推出因果，确认相关当因果。",
+      "linked_findings": [
+        "F-D01"
+      ]
+    },
+    {
+      "lint_id": "L002",
+      "disposition": "confirmed",
+      "rationale": "方法为横断面设计，讨论给出因果与干预结论，确认设计-结论不匹配。",
+      "linked_findings": [
+        "F-D02"
+      ]
+    },
+    {
+      "lint_id": "L003",
+      "disposition": "confirmed",
+      "rationale": "p = 0.21 与'差异显著'矛盾，确认显著性表述错误。",
+      "linked_findings": [
+        "F-S01"
+      ]
+    },
+    {
+      "lint_id": "L004",
+      "disposition": "confirmed",
+      "rationale": "以 p > 0.05 证明无效，确认 p 值误读。",
+      "linked_findings": [
+        "F-S02"
+      ]
+    },
+    {
+      "lint_id": "L005",
+      "disposition": "confirmed",
+      "rationale": "把 1 - p 当假说为真概率，确认 p 值误读。",
+      "linked_findings": [
+        "F-S03"
+      ]
+    },
+    {
+      "lint_id": "L006",
+      "disposition": "confirmed",
+      "rationale": "声明多重比较但全文无校正说明，确认为报告缺失（非断言未校正）。",
+      "linked_findings": [
+        "F-M01"
+      ]
+    },
+    {
+      "lint_id": "L007",
+      "disposition": "confirmed",
+      "rationale": "样本量无估算依据，确认为报告缺失，待作者补充。",
+      "linked_findings": [
+        "F-M02"
+      ]
+    },
+    {
+      "lint_id": "L008",
+      "disposition": "confirmed",
+      "rationale": "摘要 500 与方法 480 为同一总样本量口径，确认矛盾。",
+      "linked_findings": [
+        "F-N01"
+      ]
+    }
+  ],
+  "pending_ids": [
+    "F-M02"
+  ],
+  "unchecked_facets": [],
+  "unchecked_categories": []
+}

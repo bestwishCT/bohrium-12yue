@@ -1,0 +1,31 @@
+{
+  "project_id": "synthetic-greenspace-review",
+  "note": "合成脱敏样例：成员与文献均为演示虚构，不代表真实合作者或真实论文。",
+  "members": [
+    {"member_id": "alice", "role": "reviewer"},
+    {"member_id": "bob", "role": "reviewer"},
+    {"member_id": "carol", "role": "coordinator"}
+  ],
+  "candidates": [
+    {
+      "record_id": "R1",
+      "title": "Urban park use during lockdown (synthetic)",
+      "abstract": "This synthetic study examined changes in urban park visits during lockdown using mobility records. We report a decline in weekday visits."
+    },
+    {
+      "record_id": "R2",
+      "title": "Green space and wellbeing (synthetic)",
+      "abstract": "This synthetic survey linked residential green space to self-reported wellbeing in adults."
+    },
+    {
+      "record_id": "R3",
+      "title": "Traffic noise near parks (synthetic)",
+      "abstract": "This synthetic measurement study mapped traffic noise levels near park entrances."
+    },
+    {
+      "record_id": "R4",
+      "title": "Schoolyard greening (synthetic)",
+      "abstract": "This synthetic case study described schoolyard greening and outdoor lesson frequency."
+    }
+  ]
+}

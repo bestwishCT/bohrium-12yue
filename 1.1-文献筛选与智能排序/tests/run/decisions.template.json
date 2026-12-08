@@ -1,0 +1,192 @@
+[
+  {
+    "record_id": "A",
+    "input_id": "A",
+    "input_index": 1,
+    "title": "Intervention X for condition Z: a randomized trial",
+    "relation": "indirect",
+    "decision": "pending",
+    "evidence_role": "none",
+    "exclusion_reason": "",
+    "scores": {
+      "question": 0,
+      "object": 0,
+      "method": 0,
+      "evidence": 0,
+      "scope": 0
+    },
+    "evidence": [
+      {
+        "source_path": "$.candidates[0]",
+        "field": "title",
+        "quote": "Intervention X for condition Z: a randomized trial",
+        "supports": "title-only placeholder; replace with actual decision evidence"
+      }
+    ],
+    "confidence": 0.0,
+    "uncertainty": [
+      "Replace this template with a literal, evidence-based decision."
+    ],
+    "duplicate_group_id": "D001",
+    "duplicate_action": "unreviewed",
+    "canonical_record_id": "A",
+    "conflict": {
+      "status": "none",
+      "notes": "",
+      "opinion_record_ids": []
+    },
+    "rationale": ""
+  },
+  {
+    "record_id": "A-preprint",
+    "input_id": "A-preprint",
+    "input_index": 2,
+    "title": "Intervention X for condition Z: a randomized trial",
+    "relation": "indirect",
+    "decision": "pending",
+    "evidence_role": "none",
+    "exclusion_reason": "",
+    "scores": {
+      "question": 0,
+      "object": 0,
+      "method": 0,
+      "evidence": 0,
+      "scope": 0
+    },
+    "evidence": [
+      {
+        "source_path": "$.candidates[1]",
+        "field": "title",
+        "quote": "Intervention X for condition Z: a randomized trial",
+        "supports": "title-only placeholder; replace with actual decision evidence"
+      }
+    ],
+    "confidence": 0.0,
+    "uncertainty": [
+      "Replace this template with a literal, evidence-based decision."
+    ],
+    "duplicate_group_id": "D001",
+    "duplicate_action": "unreviewed",
+    "canonical_record_id": "A-preprint",
+    "conflict": {
+      "status": "none",
+      "notes": "",
+      "opinion_record_ids": []
+    },
+    "rationale": ""
+  },
+  {
+    "record_id": "B",
+    "input_id": "B",
+    "input_index": 3,
+    "title": "Intervention X in pediatric condition Q",
+    "relation": "indirect",
+    "decision": "pending",
+    "evidence_role": "none",
+    "exclusion_reason": "",
+    "scores": {
+      "question": 0,
+      "object": 0,
+      "method": 0,
+      "evidence": 0,
+      "scope": 0
+    },
+    "evidence": [
+      {
+        "source_path": "$.candidates[2]",
+        "field": "title",
+        "quote": "Intervention X in pediatric condition Q",
+        "supports": "title-only placeholder; replace with actual decision evidence"
+      }
+    ],
+    "confidence": 0.0,
+    "uncertainty": [
+      "Replace this template with a literal, evidence-based decision."
+    ],
+    "duplicate_group_id": "",
+    "duplicate_action": "unique",
+    "canonical_record_id": "B",
+    "conflict": {
+      "status": "none",
+      "notes": "",
+      "opinion_record_ids": []
+    },
+    "rationale": ""
+  },
+  {
+    "record_id": "C",
+    "input_id": "C",
+    "input_index": 4,
+    "title": "Methods relevant to intervention X in condition Z",
+    "relation": "indirect",
+    "decision": "pending",
+    "evidence_role": "none",
+    "exclusion_reason": "",
+    "scores": {
+      "question": 0,
+      "object": 0,
+      "method": 0,
+      "evidence": 0,
+      "scope": 0
+    },
+    "evidence": [
+      {
+        "source_path": "$.candidates[3]",
+        "field": "title",
+        "quote": "Methods relevant to intervention X in condition Z",
+        "supports": "title-only placeholder; replace with actual decision evidence"
+      }
+    ],
+    "confidence": 0.0,
+    "uncertainty": [
+      "Replace this template with a literal, evidence-based decision."
+    ],
+    "duplicate_group_id": "",
+    "duplicate_action": "unique",
+    "canonical_record_id": "C",
+    "conflict": {
+      "status": "none",
+      "notes": "",
+      "opinion_record_ids": []
+    },
+    "rationale": ""
+  },
+  {
+    "record_id": "D",
+    "input_id": "D",
+    "input_index": 5,
+    "title": "Observational evidence for intervention X and outcome Y",
+    "relation": "indirect",
+    "decision": "pending",
+    "evidence_role": "none",
+    "exclusion_reason": "",
+    "scores": {
+      "question": 0,
+      "object": 0,
+      "method": 0,
+      "evidence": 0,
+      "scope": 0
+    },
+    "evidence": [
+      {
+        "source_path": "$.candidates[4]",
+        "field": "title",
+        "quote": "Observational evidence for intervention X and outcome Y",
+        "supports": "title-only placeholder; replace with actual decision evidence"
+      }
+    ],
+    "confidence": 0.0,
+    "uncertainty": [
+      "Replace this template with a literal, evidence-based decision."
+    ],
+    "duplicate_group_id": "",
+    "duplicate_action": "unique",
+    "canonical_record_id": "D",
+    "conflict": {
+      "status": "none",
+      "notes": "",
+      "opinion_record_ids": []
+    },
+    "rationale": ""
+  }
+]

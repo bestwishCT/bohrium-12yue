@@ -1,0 +1,161 @@
+{
+  "case_id": "synthetic-logic-001",
+  "material_source_path": "$.manuscript",
+  "material_selection_verified": true,
+  "output_contract": null,
+  "sections": [
+    {
+      "section_id": "abstract",
+      "title": "摘要",
+      "text": "本研究表明睡眠充足者认知更好。共纳入 200 名参与者。",
+      "char_count": 28,
+      "sentence_count": 2
+    },
+    {
+      "section_id": "introduction",
+      "title": "引言",
+      "text": "本研究旨在分析睡眠时长与认知评分的关系。本文将验证咖啡因导致认知提升。",
+      "char_count": 35,
+      "sentence_count": 2
+    },
+    {
+      "section_id": "methods",
+      "title": "方法",
+      "text": "本研究为横断面观察性研究。样本量为 200。采用问卷与认知测试。",
+      "char_count": 32,
+      "sentence_count": 3
+    },
+    {
+      "section_id": "results",
+      "title": "结果",
+      "text": "睡眠时长与认知评分相关（r = 0.35，p = 0.01）。共纳入 198 名参与者。咖啡因摄入与认知评分无显著关联。",
+      "char_count": 60,
+      "sentence_count": 3
+    },
+    {
+      "section_id": "discussion",
+      "title": "讨论",
+      "text": "因此，充足睡眠导致认知能力提高。有研究认为咖啡因能增强记忆[1]。综上，应推广睡眠干预以预防认知衰退。假设未来研究证实该机制，则可开发相应药物。",
+      "char_count": 72,
+      "sentence_count": 4
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "K001",
+      "section_id": "abstract",
+      "section_title": "摘要",
+      "sentence_index": 1,
+      "locator": "abstract#sent1",
+      "quote": "本研究表明睡眠充足者认知更好。",
+      "kind_hint": "author_claim"
+    },
+    {
+      "claim_id": "K002",
+      "section_id": "introduction",
+      "section_title": "引言",
+      "sentence_index": 2,
+      "locator": "introduction#sent2",
+      "quote": "本文将验证咖啡因导致认知提升。",
+      "kind_hint": "author_claim"
+    },
+    {
+      "claim_id": "K003",
+      "section_id": "discussion",
+      "section_title": "讨论",
+      "sentence_index": 1,
+      "locator": "discussion#sent1",
+      "quote": "因此，充足睡眠导致认知能力提高。",
+      "kind_hint": "author_claim"
+    },
+    {
+      "claim_id": "K004",
+      "section_id": "discussion",
+      "section_title": "讨论",
+      "sentence_index": 2,
+      "locator": "discussion#sent2",
+      "quote": "有研究认为咖啡因能增强记忆[1]。",
+      "kind_hint": "cited_opinion"
+    },
+    {
+      "claim_id": "K005",
+      "section_id": "discussion",
+      "section_title": "讨论",
+      "sentence_index": 3,
+      "locator": "discussion#sent3",
+      "quote": "综上，应推广睡眠干预以预防认知衰退。",
+      "kind_hint": "author_claim"
+    },
+    {
+      "claim_id": "K006",
+      "section_id": "discussion",
+      "section_title": "讨论",
+      "sentence_index": 4,
+      "locator": "discussion#sent4",
+      "quote": "假设未来研究证实该机制，则可开发相应药物。",
+      "kind_hint": "hypothesis"
+    }
+  ],
+  "lint_flags": [
+    {
+      "lint_id": "L001",
+      "kind": "causal_overclaim",
+      "section_id": "discussion",
+      "locator": "discussion#sent1",
+      "quote": "因此，充足睡眠导致认知能力提高。"
+    },
+    {
+      "lint_id": "L002",
+      "kind": "intro_promise_unverified",
+      "section_id": "introduction",
+      "locator": "introduction#sent1",
+      "quote": "本研究旨在分析睡眠时长与认知评分的关系。"
+    },
+    {
+      "lint_id": "L003",
+      "kind": "intro_promise_unverified",
+      "section_id": "introduction",
+      "locator": "introduction#sent2",
+      "quote": "本文将验证咖啡因导致认知提升。"
+    },
+    {
+      "lint_id": "L004",
+      "kind": "numeric_inconsistency",
+      "label": "sample_size",
+      "section_id": "abstract",
+      "locator": "cross-section",
+      "quote": "共纳入 200",
+      "values": [
+        "198",
+        "200"
+      ],
+      "occurrences": [
+        {
+          "value": "200",
+          "section_id": "abstract",
+          "quote": "共纳入 200"
+        },
+        {
+          "value": "200",
+          "section_id": "abstract",
+          "quote": "200 名参与者"
+        },
+        {
+          "value": "200",
+          "section_id": "methods",
+          "quote": "样本量为 200"
+        },
+        {
+          "value": "198",
+          "section_id": "results",
+          "quote": "共纳入 198"
+        },
+        {
+          "value": "198",
+          "section_id": "results",
+          "quote": "198 名参与者"
+        }
+      ]
+    }
+  ]
+}

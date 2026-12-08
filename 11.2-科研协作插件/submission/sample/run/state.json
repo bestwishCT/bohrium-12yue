@@ -1,0 +1,77 @@
+{
+  "project_id": "synthetic-greenspace-review",
+  "project_path": "/Users/chengtao/Documents/qoder-workspace/波尔12月赛/11.2-科研协作插件/submission/sample/project.json",
+  "members": {
+    "alice": "reviewer",
+    "bob": "reviewer",
+    "carol": "coordinator"
+  },
+  "reviewers": [
+    "alice",
+    "bob"
+  ],
+  "candidates": [
+    {
+      "record_id": "R1",
+      "title": "Urban park use during lockdown (synthetic)",
+      "abstract": "This synthetic study examined changes in urban park visits during lockdown using mobility records. We report a decline in weekday visits."
+    },
+    {
+      "record_id": "R2",
+      "title": "Green space and wellbeing (synthetic)",
+      "abstract": "This synthetic survey linked residential green space to self-reported wellbeing in adults."
+    },
+    {
+      "record_id": "R3",
+      "title": "Traffic noise near parks (synthetic)",
+      "abstract": "This synthetic measurement study mapped traffic noise levels near park entrances."
+    },
+    {
+      "record_id": "R4",
+      "title": "Schoolyard greening (synthetic)",
+      "abstract": "This synthetic case study described schoolyard greening and outdoor lesson frequency."
+    }
+  ],
+  "candidates_digest": "6f488439b186f7105b36cbf4bbe4402e6bfe28a85d0e78b4f33646c05f215701",
+  "roster_digest": "223ff4078ee8e2ebf8197f4a2e65006ba99c56fac5118bda28854c173f4ffd15",
+  "sheets": {
+    "alice": {
+      "status": "submitted",
+      "digest": "b3d7fad573b6d50b4a51361e18a4ef0af274320cd5ee5e1c6c8b16b11b2b0d9d"
+    },
+    "bob": {
+      "status": "submitted",
+      "digest": "9a01fc17c7b41b44ba889c04ff4255f8ab63ecc5728acd99b4cf768b1f6c88ec"
+    }
+  },
+  "locks": {
+    "R2": {
+      "owner": "carol",
+      "scope": "final_decision_and_reviewer_positions",
+      "positions": {
+        "alice": "f18de9c7242ae1aa695ed830ae27d67498e3f909f4b931ddda821ad08a08984b",
+        "bob": "4189278950d10edf60b8796ebee86370492ca4530fba6f542580da57f320715b"
+      }
+    },
+    "R4": {
+      "owner": "carol",
+      "scope": "final_decision_and_reviewer_positions",
+      "positions": {
+        "alice": "80684bb84a38bfd957c1e347e9f9949d6b4827e6f8e014d4400525a8e9130d91",
+        "bob": "05c5971de01200b7e009b74dfcbd0a54b5c14fe67ffd4e7a0cc71ab7d352d518"
+      }
+    }
+  },
+  "finals": {
+    "R2": {
+      "decision": "exclude",
+      "reason": "讨论后认定居住区绿地暴露不属于公园使用范围",
+      "resolved_by": "carol"
+    },
+    "R4": {
+      "decision": "keep",
+      "reason": "讨论后同意儿童绿地使用纳入第二个研究问题",
+      "resolved_by": "carol"
+    }
+  }
+}

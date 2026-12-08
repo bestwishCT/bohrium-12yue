@@ -1,0 +1,26 @@
+[
+  {
+    "record_id": "R1",
+    "decision": "keep",
+    "reason": "matches the exposure and period of interest",
+    "quote": "changes in urban park visits during lockdown"
+  },
+  {
+    "record_id": "R2",
+    "decision": "exclude",
+    "reason": "residential exposure is outside the park-use scope",
+    "quote": "linked residential green space to self-reported wellbeing"
+  },
+  {
+    "record_id": "R3",
+    "decision": "exclude",
+    "reason": "outcome is noise, not green space use",
+    "quote": "mapped traffic noise levels near park entrances"
+  },
+  {
+    "record_id": "R4",
+    "decision": "keep",
+    "reason": "children's green space use answers the second review question",
+    "quote": "described schoolyard greening and outdoor lesson frequency"
+  }
+]

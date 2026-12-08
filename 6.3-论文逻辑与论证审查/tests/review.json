@@ -1,0 +1,165 @@
+{
+  "claims": [
+    {
+      "claim_id": "K001",
+      "kind": "author_claim",
+      "support_level": "supported",
+      "evidence": [{"section_id": "results", "quote": "睡眠时长与认知评分相关（r = 0.35，p = 0.01）。"}],
+      "linked_findings": [],
+      "missing_info": "",
+      "rationale": "结果报告显著正相关，支持摘要的关联性表述（未超出相关强度）。"
+    },
+    {
+      "claim_id": "K002",
+      "kind": "author_claim",
+      "support_level": "unsupported",
+      "evidence": [{"section_id": "results", "quote": "咖啡因摄入与认知评分无显著关联。"}],
+      "linked_findings": ["F-R01"],
+      "missing_info": "",
+      "rationale": "引言承诺验证咖啡因的因果效应，结果为阴性且横断面设计无法验证因果。"
+    },
+    {
+      "claim_id": "K003",
+      "kind": "author_claim",
+      "support_level": "unsupported",
+      "evidence": [
+        {"section_id": "discussion", "quote": "因此，充足睡眠导致认知能力提高。"},
+        {"section_id": "methods", "quote": "本研究为横断面观察性研究。"}
+      ],
+      "linked_findings": ["F-C01"],
+      "missing_info": "",
+      "rationale": "横断面相关证据不能支持因果结论，结论强度超出数据。"
+    },
+    {
+      "claim_id": "K004",
+      "kind": "cited_opinion",
+      "support_level": "cannot_determine",
+      "evidence": [],
+      "linked_findings": [],
+      "missing_info": "文献[1]原文未提供，无法核对转述是否忠实。",
+      "rationale": "转述他人观点，非作者主张；原文缺失，不作错误断言。"
+    },
+    {
+      "claim_id": "K005",
+      "kind": "author_claim",
+      "support_level": "unsupported",
+      "evidence": [
+        {"section_id": "discussion", "quote": "综上，应推广睡眠干预以预防认知衰退。"},
+        {"section_id": "methods", "quote": "本研究为横断面观察性研究。"}
+      ],
+      "linked_findings": ["F-C02"],
+      "missing_info": "",
+      "rationale": "从单一横断面相关推出干预推广建议，属以偏概全。"
+    },
+    {
+      "claim_id": "K006",
+      "kind": "hypothesis",
+      "support_level": "not_applicable",
+      "evidence": [],
+      "linked_findings": [],
+      "missing_info": "",
+      "rationale": "明示假设情形（'假设未来研究证实'），按假设处理，不判缺陷。"
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "F-C01",
+      "facet": "reasoning_chain",
+      "category": "argument_chain",
+      "logic_type": "claim_overstrength",
+      "status": "issue",
+      "verdict": "error",
+      "severity": "critical",
+      "severity_basis": "因果结论动摇主结论；观察性设计无法支持，可通过改写表述修正。",
+      "location": {"section_id": "discussion", "locator": "discussion#sent1", "quote": "因此，充足睡眠导致认知能力提高。"},
+      "evidence": [
+        {"section_id": "discussion", "quote": "因此，充足睡眠导致认知能力提高。"},
+        {"section_id": "methods", "quote": "本研究为横断面观察性研究。"}
+      ],
+      "basis": "方法为横断面观察性设计，讨论却给出因果结论；相关性与因果性混用。",
+      "suggestion": "将'充足睡眠导致认知能力提高'改为'充足睡眠与更好的认知评分相关'，删除因果表述或补充纵向/干预证据。",
+      "missing_info": ""
+    },
+    {
+      "finding_id": "F-C02",
+      "facet": "reasoning_chain",
+      "category": "argument_chain",
+      "logic_type": "hasty_generalization",
+      "status": "issue",
+      "verdict": "error",
+      "severity": "major",
+      "severity_basis": "影响结论外推范围；可通过限定结论修正，不影响数据本身。",
+      "location": {"section_id": "discussion", "locator": "discussion#sent3", "quote": "综上，应推广睡眠干预以预防认知衰退。"},
+      "evidence": [
+        {"section_id": "discussion", "quote": "综上，应推广睡眠干预以预防认知衰退。"},
+        {"section_id": "methods", "quote": "本研究为横断面观察性研究。"}
+      ],
+      "basis": "单一横断面相关研究不足以支持干预推广与预防结论，缺少干预证据与对照。",
+      "suggestion": "将'应推广睡眠干预以预防认知衰退'限定为'本研究提示睡眠与认知相关，干预效果需试验验证'。",
+      "missing_info": ""
+    },
+    {
+      "finding_id": "F-R01",
+      "facet": "cross_section_consistency",
+      "category": "argument_chain",
+      "logic_type": "promise_not_delivered",
+      "status": "issue",
+      "verdict": "error",
+      "severity": "major",
+      "severity_basis": "引言承诺未在结果交付，影响论证链完整性；可通过改写承诺句修正。",
+      "location": {"section_id": "introduction", "locator": "introduction#sent2", "quote": "本文将验证咖啡因导致认知提升。"},
+      "evidence": [
+        {"section_id": "introduction", "quote": "本文将验证咖啡因导致认知提升。"},
+        {"section_id": "results", "quote": "咖啡因摄入与认知评分无显著关联。"}
+      ],
+      "basis": "引言承诺验证咖啡因因果效应，结果报告无显著关联，且横断面设计本就无法验证因果；承诺与交付不一致。",
+      "suggestion": "把引言承诺句改写为'分析咖啡因摄入与认知评分的关联'，并在讨论中说明阴性结果及其含义。",
+      "missing_info": ""
+    },
+    {
+      "finding_id": "F-N01",
+      "facet": "cross_section_consistency",
+      "category": "fact_verification",
+      "logic_type": "cross_section_inconsistency",
+      "status": "issue",
+      "verdict": "error",
+      "severity": "major",
+      "severity_basis": "样本量口径矛盾影响可复现性；需核对原始记录修正。",
+      "location": {"section_id": "methods", "locator": "methods#sent2", "quote": "样本量为 200。"},
+      "evidence": [
+        {"section_id": "methods", "quote": "样本量为 200。"},
+        {"section_id": "results", "quote": "共纳入 198 名参与者。"}
+      ],
+      "basis": "方法样本量 200 与结果样本量 198 不一致，正文未说明剔除或失访。",
+      "suggestion": "核对入组记录，统一方法与结果的样本量，并在方法中说明差额原因。",
+      "missing_info": ""
+    }
+  ],
+  "facet_coverage": [
+    {"facet": "claim_extraction", "checked": true, "note": "已抽取 6 条主张并逐条判定类型与支持度，区分作者主张、转述观点与假设。", "finding_ids": []},
+    {"facet": "evidence_support", "checked": true, "note": "主张证据逐条核对；不支持主张已关联论证链发现。", "finding_ids": []},
+    {"facet": "reasoning_chain", "checked": true, "note": "因果混用与以偏概全已报告。", "finding_ids": ["F-C01", "F-C02"]},
+    {"facet": "cross_section_consistency", "checked": true, "note": "引言承诺交付与跨章节样本量一致性已检查。", "finding_ids": ["F-R01", "F-N01"]}
+  ],
+  "category_coverage": [
+    {"category": "fact_verification", "checked": true, "note": "跨章节样本量矛盾已报告。", "finding_ids": ["F-N01"]},
+    {"category": "citation_support", "checked": true, "note": "文献[1]原文未提供，转述忠实性待复核（见主张 K004）。", "finding_ids": []},
+    {"category": "method_design", "checked": true, "note": "横断面设计已识别；设计-结论匹配问题见论证链。", "finding_ids": []},
+    {"category": "statistical_reporting", "checked": true, "note": "相关系数与 p 值报告未见矛盾；样本量矛盾见事实核验。", "finding_ids": []},
+    {"category": "argument_chain", "checked": true, "note": "因果强度、外推与承诺交付问题集中报告。", "finding_ids": ["F-C01", "F-C02", "F-R01"]},
+    {"category": "academic_norms", "checked": true, "note": "材料未含声明段落，范围受限已记入不确定性。", "finding_ids": []}
+  ],
+  "section_review": [
+    {"section_id": "abstract", "reviewed": true, "note": "已通读全节。"},
+    {"section_id": "introduction", "reviewed": true, "note": "已通读全节。"},
+    {"section_id": "methods", "reviewed": true, "note": "已通读全节。"},
+    {"section_id": "results", "reviewed": true, "note": "已通读全节。"},
+    {"section_id": "discussion", "reviewed": true, "note": "已通读全节。"}
+  ],
+  "lint_dispositions": [
+    {"lint_id": "L001", "disposition": "confirmed", "rationale": "横断面设计下讨论给出因果结论，确认因果过度主张。", "linked_findings": ["F-C01"]},
+    {"lint_id": "L002", "disposition": "dismissed", "rationale": "睡眠与认知关系已在结果交付（r = 0.35，p = 0.01），承诺已履行。", "linked_findings": []},
+    {"lint_id": "L003", "disposition": "confirmed", "rationale": "咖啡因因果承诺未在结果交付，结果为阴性。", "linked_findings": ["F-R01"]},
+    {"lint_id": "L004", "disposition": "confirmed", "rationale": "方法 200 与结果 198 为同一总样本量口径，确认矛盾。", "linked_findings": ["F-N01"]}
+  ]
+}
